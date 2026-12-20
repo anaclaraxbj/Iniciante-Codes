@@ -1,8 +1,6 @@
 
-# Dados originais da base DMR-IR: nunca publicar
-/Maratonas/output/
-/Exercícios neps academy/output/
-/Exercícios beecrowd/output/
 
-.env
-.vscode/
+# Pastas de output (saída)
+Maratonas/output/
+Exercícios neps academy/output/
+Exercícios beecrowd/output/
